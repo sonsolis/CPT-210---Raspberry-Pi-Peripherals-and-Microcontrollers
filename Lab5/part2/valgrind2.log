@@ -1,0 +1,28 @@
+==50516== Memcheck, a memory error detector
+==50516== Copyright (C) 2002-2022, and GNU GPL'd, by Julian Seward et al.
+==50516== Using Valgrind-3.19.0 and LibVEX; rerun with -h for copyright info
+==50516== Command: ./null
+==50516== Parent PID: 2012
+==50516== 
+==50516== Invalid read of size 4
+==50516==    at 0x120764: main (null.c:18)
+==50516==  Address 0x0 is not stack'd, malloc'd or (recently) free'd
+==50516== 
+==50516== 
+==50516== Process terminating with default action of signal 11 (SIGSEGV)
+==50516==  Access not within mapped region at address 0x0
+==50516==    at 0x120764: main (null.c:18)
+==50516==  If you believe this happened as a result of a stack
+==50516==  overflow in your program's main thread (unlikely but
+==50516==  possible), you can try to increase the size of the
+==50516==  main thread stack using the --main-stacksize= flag.
+==50516==  The main thread stack size used in this run was 8388608.
+==50516== 
+==50516== HEAP SUMMARY:
+==50516==     in use at exit: 0 bytes in 0 blocks
+==50516==   total heap usage: 0 allocs, 0 frees, 0 bytes allocated
+==50516== 
+==50516== All heap blocks were freed -- no leaks are possible
+==50516== 
+==50516== For lists of detected and suppressed errors, rerun with: -s
+==50516== ERROR SUMMARY: 1 errors from 1 contexts (suppressed: 0 from 0)

@@ -1,0 +1,14 @@
+[Unit]
+Description=My CPU Core Temp Service
+After=network.target
+
+[Service]
+ExecStart=sudo /usr/bin/python3 -u lab10_part5.py
+WorkingDirectory=/home/msolis/Desktop/CPT210/Labs/Lab10/part5/
+StandardOutput=inherit
+StandardError=inherit
+Restart=always
+User=msolis
+
+[Install]
+WantedBy=multi-user.target
